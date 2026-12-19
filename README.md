@@ -9,15 +9,15 @@ phân tích dữ liệu chất lượng rượu vang
 - Đảm bảo đủ 5 vai trò, mỗi thành viên có ít nhất 1 Pull Request đã merge vào `main`.
 
 ## 2. Phân công & lộ trình PR
-| Thành viên | Vai trò | Nhánh | File chính | Trạng thái PR |
-| :--- | :--- | :--- | :--- | :--- |
-| [1.NGUYỄN THỊ PHƯƠNG THẢO] | Điều phối | `docs/coordination-plan` | `docs/coordination.md` | [Chờ/Đã merge] |
-| [2.NGUYỄN THỊ HẢI YẾN] | Kỹ sư dữ liệu | `feat/data-cleaning` | `data/README.md`, `notebooks/01_clean_wine.ipynb` | [Chờ/Đã merge] |
-| [3.NGUYỄN HỒNG DIỆP] | Phân tích viên | `feat/eda-quality` | `notebooks/02_analysis_wine.ipynb` | [Chờ/Đã merge] |
-| [4.NGUYỄN THỊ MAI] | Trực quan, kể chuyện | `feat/charts-slides` | `reports/figures/`, `slides/README.md` | [Chờ/Đã merge] |
-| [5.NGUYỄN THỊ MAI LAN] | Kiểm định, tài liệu | `docs/readme-ethics` | `README.md`, `ethics_checklist.md` | [Chờ/Đã merge] |
+| Thành viên | Vai trò |  nhiệm vụ |
+| :--- | :--- | :--- | 
+| [1.NGUYỄN THỊ PHƯƠNG THẢO] | Điều phối | Khởi tạo dự án và phân công nhiệm vụ|
+| [2.NGUYỄN THỊ HẢI YẾN] | Kỹ sư dữ liệu |đọc dữ liệu , làm sạch và xuất dữ liệu|
+| [3.NGUYỄN HỒNG DIỆP] | Phân tích viên | so sánh 2 loại rượu và chạy notebook phân tích|
+| [4.NGUYỄN THỊ MAI] | Trực quan, kể chuyện | vẽ biểu đồ |
+| [5.NGUYỄN THỊ MAI LAN] | Kiểm định, tài liệu | output ,kiểm tra , chốt tài liệu|
 
-## 3. Lịch trình nhanh
+
 - **Mốc 1:** Người 1 dựng repo; Người 2 tạo xong dữ liệu sạch & mở PR #1.
 - **Mốc 2:** Người 5 duyệt PR #1 -> Người 3 chạy phân tích 2 câu hỏi & mở PR #2.
 - - **Mốc 3:** Người 4 vẽ biểu đồ, dựng slide & mở PR #3.
