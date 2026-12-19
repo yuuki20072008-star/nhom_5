@@ -14,7 +14,7 @@ Dữ liệu gốc từ UCI Wine Quality (winequality-red.csv, winequality-white.
 | [2. Nguyễn Thị Hải Yến] | Kỹ sư dữ liệu | `feat/data-cleaning` | `data/README.md`, `notebooks/01_clean_wine.ipynb` | [Chờ/Đã merge] |
 | [3. Nguyễn Hồng Diệp] | Phân tích viên | `feat/eda-quality` | `notebooks/02_analysis_wine.ipynb` | [Chờ/Đã merge] |
 | [4. Nguyễn Thị Mai] | Trực quan, kể chuyện | `feat/charts-slides` | `reports/figures/`, `slides/README.md` | [Chờ/Đã merge] |
-| [5. Nguyễn Mai Lan] | Kiểm định, tài liệu | `docs/readme-ethics` | `README.md`, `ethics_checklist.md` | [Chờ/Đã merge] |
+| [5. Nguyễn Thị Mai Lan] | Kiểm định, tài liệu | `docs/readme-ethics` | `README.md`, `ethics_checklist.md` | [Chờ/Đã merge] |
 
 ## 3. Lịch trình nhanh
 - **Mốc 1:** Người 1 dựng repo; Người 2 tạo xong dữ liệu sạch & mở PR #1.
