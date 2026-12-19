@@ -15,7 +15,7 @@ phân tích dữ liệu chất lượng rượu vang
 | [2.NGUYỄN THỊ HẢI YẾN] | Kỹ sư dữ liệu | `feat/data-cleaning` | `data/README.md`, `notebooks/01_clean_wine.ipynb` | [Chờ/Đã merge] |
 | [3.NGUYỄN HỒNG DIỆP] | Phân tích viên | `feat/eda-quality` | `notebooks/02_analysis_wine.ipynb` | [Chờ/Đã merge] |
 | [4.NGUYỄN THỊ MAI] | Trực quan, kể chuyện | `feat/charts-slides` | `reports/figures/`, `slides/README.md` | [Chờ/Đã merge] |
-| [5.NGUYỄN MAI LAN] | Kiểm định, tài liệu | `docs/readme-ethics` | `README.md`, `ethics_checklist.md` | [Chờ/Đã merge] |
+| [5.NGUYỄN THỊ MAI LAN] | Kiểm định, tài liệu | `docs/readme-ethics` | `README.md`, `ethics_checklist.md` | [Chờ/Đã merge] |
 
 ## 3. Lịch trình nhanh
 - **Mốc 1:** Người 1 dựng repo; Người 2 tạo xong dữ liệu sạch & mở PR #1.
